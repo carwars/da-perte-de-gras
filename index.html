@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08090c"><meta name="description" content="DA Perte de Gras — comprendre les mécanismes de la perte de gras en seize illustrations.">
+<title>DA Perte de Gras | Discipline Athletic</title>
+<link rel="icon" href="da-favicon.ico" sizes="any"><link rel="icon" type="image/webp" href="da-favicon.webp"><link rel="apple-touch-icon" href="da-favicon.webp">
+<link rel="preload" as="image" href="DA_Gras_01_Couverture.webp">
+<style>
+:root{color-scheme:dark;--red:#ed171c;--white:#f5f5f7;--muted:#aeb1b9;--bg:#08090c}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}body{overflow:hidden}.app{height:100dvh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 0%,#251014 0%,#08090c 65%)}.topbar{height:54px;min-height:54px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));border-bottom:1px solid #ffffff19;background:#08090ce8}.brand{display:flex;align-items:center;gap:10px;min-width:0}.brand img{height:30px;width:30px;object-fit:contain}.brand strong{font-size:13px;letter-spacing:.055em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kicker{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.stage{min-height:0;flex:1;display:flex;align-items:center;justify-content:center;position:relative;padding:10px 16px}.slide{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;aspect-ratio:16/9;box-shadow:0 12px 50px #0009;border:0;user-select:none;-webkit-user-drag:none}.controls{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px max(16px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));border-top:1px solid #ffffff1a;background:#09090c}.control-group{display:flex;gap:8px;align-items:center}.btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border:1px solid #ffffff35;border-radius:10px;background:linear-gradient(180deg,#292a30,#15161b);color:#fff;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .15s,border-color .15s}.btn:hover:not(:disabled){background:#38343a;border-color:#f44}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}.btn:disabled{opacity:.32;cursor:not-allowed}.btn-primary{background:linear-gradient(180deg,#eb2529,#8c080d);border-color:#f64b50}.btn-primary:hover:not(:disabled){background:linear-gradient(180deg,#ff353a,#b30a10)}.btn svg{width:17px;height:17px;flex:none}.count{font-size:13px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.rotate{display:none;position:fixed;inset:0;z-index:20;background:radial-gradient(circle at center,#290e12,#07080a 72%);padding:28px;text-align:center;align-items:center;justify-content:center;flex-direction:column;gap:16px}.rotate img{width:82px;height:82px;object-fit:contain}.rotate h1{font-size:clamp(22px,6vw,32px);margin:0}.rotate p{font-size:16px;line-height:1.5;color:#d2d3d6;max-width:340px;margin:0}.phone{width:52px;height:88px;border:4px solid #f22;border-radius:11px;position:relative;animation:turn 2.8s ease-in-out infinite}.phone:after{content:"";position:absolute;top:7px;left:50%;width:14px;height:3px;border-radius:3px;background:#f22;transform:translateX(-50%)}@keyframes turn{0%,18%{transform:rotate(0)}45%,75%{transform:rotate(90deg)}100%{transform:rotate(0)}}@media (orientation:portrait) and (max-width:850px){.rotate{display:flex}}@media (max-height:500px){.topbar{height:39px;min-height:39px}.brand img{height:23px;width:23px}.controls{min-height:54px;padding-top:5px;padding-bottom:5px}.btn{min-height:40px;padding:7px 11px}.stage{padding:3px 8px}}@media (max-width:600px){.btn{font-size:12px;padding:8px 10px}.btn .label{display:none}.brand strong{font-size:11px}.controls{gap:5px}.control-group{gap:5px}.count{font-size:12px}}@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+<header class="topbar"><div class="brand"><img src="da-favicon.webp" alt=""><strong>DA Perte de Gras</strong></div><span class="kicker">DA Learn Studio</span></header>
+<main class="stage" id="stage"><img class="slide" id="slide" src="DA_Gras_01_Couverture.webp" alt="La perte de gras : le mécanisme complet, du stockage à l’élimination." draggable="false"><p id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></p></main>
+<nav class="controls" aria-label="Navigation entre les illustrations"><div class="control-group"><button class="btn" id="home" type="button" title="Revenir à l’introduction" aria-label="Revenir à l’introduction"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></svg><span class="label">Introduction</span></button><button class="btn" id="fullscreen" type="button" title="Activer le plein écran" aria-label="Activer le plein écran"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span class="label">Plein écran</span></button></div><div class="control-group"><button class="btn" id="prev" type="button" aria-label="Précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span class="label">Précédent</span></button><span class="count" id="counter" aria-label="Progression">1 / 16</span><button class="btn btn-primary" id="next" type="button" aria-label="Suivant"><span class="label">Suivant</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div></nav>
+</div>
+<div class="rotate" role="status" aria-label="Veuillez passer votre téléphone en mode paysage"><img src="da-favicon.webp" alt="Discipline Athletic"><div class="phone" aria-hidden="true"></div><h1>Passez en mode paysage</h1><p>Tournez votre smartphone à l’horizontale pour profiter pleinement des illustrations.</p></div>
+<script>
+(()=>{'use strict';
+const slides=[
+  {
+    "file": "DA_Gras_01_Couverture.webp",
+    "name": "Introduction",
+    "alt": "La perte de gras : le mécanisme complet, du stockage à l’élimination."
+  },
+  {
+    "file": "DA_Gras_02_Stockage.webp",
+    "name": "Où se stocke la graisse ?",
+    "alt": "La graisse est stockée dans les adipocytes, principalement sous la peau et autour des organes."
+  },
+  {
+    "file": "DA_Gras_03_Triglycerides.webp",
+    "name": "Les triglycérides",
+    "alt": "Un triglycéride est constitué de trois acides gras et d’un glycérol."
+  },
+  {
+    "file": "DA_Gras_04_Reserve_energie.webp",
+    "name": "Une réserve d’énergie",
+    "alt": "Un kilogramme de tissu adipeux représente environ 7 700 kcal ; cinq kilogrammes environ 38 500 kcal."
+  },
+  {
+    "file": "DA_Gras_05_Declencheur.webp",
+    "name": "Le déclencheur",
+    "alt": "Déficit énergétique et hormones lipolytiques, notamment adrénaline et noradrénaline : mobilisation des graisses."
+  },
+  {
+    "file": "DA_Gras_06_Lipolyse.webp",
+    "name": "La lipolyse",
+    "alt": "Les triglycérides libèrent des acides gras et du glycérol, réutilisé par le foie."
+  },
+  {
+    "file": "DA_Gras_07_Transport_sanguin.webp",
+    "name": "Le transport dans le sang",
+    "alt": "Les acides gras circulent dans le sang liés à l’albumine vers les muscles et autres organes."
+  },
+  {
+    "file": "DA_Gras_08_Arrivee_muscle.webp",
+    "name": "L’arrivée dans le muscle",
+    "alt": "Les acides gras provenant du sang entrent dans les myocytes pour être utilisés comme carburant."
+  },
+  {
+    "file": "DA_Gras_09_Cellule_musculaire.webp",
+    "name": "La cellule musculaire",
+    "alt": "Les acides gras sont dirigés vers les mitochondries, centrales énergétiques de la cellule musculaire."
+  },
+  {
+    "file": "DA_Gras_10_Beta_oxydation.webp",
+    "name": "La bêta-oxydation",
+    "alt": "La bêta-oxydation dégrade les acides gras dans les mitochondries et contribue à la production d’ATP."
+  },
+  {
+    "file": "DA_Gras_11_Utilisation_energie.webp",
+    "name": "L’utilisation de l’énergie",
+    "alt": "L’ATP alimente la contraction musculaire et contribue à couvrir les besoins énergétiques."
+  },
+  {
+    "file": "DA_Gras_12_Elimination.webp",
+    "name": "L’élimination",
+    "alt": "Le carbone des graisses oxydées est principalement éliminé sous forme de CO₂ par la respiration."
+  },
+  {
+    "file": "DA_Gras_13_Adipocyte.webp",
+    "name": "L’adipocyte rétrécit",
+    "alt": "Les adipocytes diminuent de volume lors du déstockage."
+  },
+  {
+    "file": "DA_Gras_14_Exemple.webp",
+    "name": "Exemple : perdre 5 kg de gras",
+    "alt": "Exemple théorique : cinq kilogrammes de graisse représentent environ 38 500 kcal. La slide illustre un déficit de 1 000 kcal par jour sur 38 à 45 jours, sans recommandation individuelle."
+  },
+  {
+    "file": "DA_Gras_15_Facteurs_cles.webp",
+    "name": "Les facteurs clés",
+    "alt": "Alimentation maîtrisée, entraînement régulier, sommeil, gestion du stress, hydratation et activité quotidienne."
+  },
+  {
+    "file": "DA_Gras_16_Synthese.webp",
+    "name": "Synthèse : le cycle complet",
+    "alt": "Stockage des triglycérides, libération par lipolyse, transformation par bêta-oxydation et élimination du CO₂."
+  }
+];
+let current=0;const $=id=>document.getElementById(id);const img=$('slide'),prev=$('prev'),next=$('next'),home=$('home'),counter=$('counter'),fs=$('fullscreen');
+function render(){const s=slides[current];img.src=s.file;img.alt=s.alt;counter.textContent=`${current+1} / ${slides.length}`;counter.setAttribute('aria-label',`Illustration ${current+1} sur ${slides.length}`);prev.disabled=current===0;next.disabled=current===slides.length-1;home.disabled=current===0;document.title=`${s.name} | DA Perte de Gras`;$('announce').textContent=`${s.name}, illustration ${current+1} sur ${slides.length}`;}
+function go(n){if(n<0||n>=slides.length||n===current)return;current=n;render();}
+prev.addEventListener('click',()=>go(current-1));next.addEventListener('click',()=>go(current+1));home.addEventListener('click',()=>go(0));
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(current+1)}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(current-1)}if(e.key==='Home'){e.preventDefault();go(0)}if(e.key==='End'){e.preventDefault();go(slides.length-1)}});
+async function lockLandscape(){try{if(screen.orientation&&typeof screen.orientation.lock==='function')await screen.orientation.lock('landscape')}catch(e){/* Orientation lock is browser dependent. */}}
+fs.addEventListener('click',async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen();await lockLandscape()}else{await document.exitFullscreen()}}catch(e){console.info('Plein écran non disponible sur ce navigateur.')}});
+document.addEventListener('fullscreenchange',()=>{const on=!!document.fullscreenElement;fs.setAttribute('aria-label',on?'Quitter le plein écran':'Activer le plein écran');fs.title=on?'Quitter le plein écran':'Activer le plein écran';if(on)lockLandscape();else{try{screen.orientation?.unlock?.()}catch(e){}}});
+for(const s of slides.slice(1)){const preload=new Image();preload.src=s.file;}
+render();
+})();
+</script>
+</body></html>
